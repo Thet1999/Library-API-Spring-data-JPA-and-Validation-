@@ -14,6 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.ninja.library.dto.ApiResponse;
 import com.ninja.library.entity.Book;
+import com.ninja.library.entity.BorrowHistory;
 import com.ninja.library.service.BookService;
 
 import jakarta.validation.Valid;
@@ -29,8 +30,10 @@ public class BookController {
 	}
 
 	@GetMapping
-	public List<Book> getAllBooks() {
-		return bookService.getAllBooks();
+	public ResponseEntity<ApiResponse<List<Book>>> getAllBooks() {
+		List<Book> books = bookService.getAllBooks() ;
+		return ResponseEntity.ok(new ApiResponse<>(""+ books.size() + " Books retrieved successfully", books));
+	
 	}
 
 	@GetMapping("/{id}")

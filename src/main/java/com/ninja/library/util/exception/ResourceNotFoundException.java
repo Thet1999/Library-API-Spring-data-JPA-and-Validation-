@@ -1,4 +1,4 @@
-package com.ninja.library.exception;
+package com.ninja.library.util.exception;
 
 public class ResourceNotFoundException extends RuntimeException {
 

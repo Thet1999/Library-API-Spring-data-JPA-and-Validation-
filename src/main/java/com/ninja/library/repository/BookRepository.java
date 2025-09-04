@@ -6,4 +6,6 @@ import com.ninja.library.entity.Book;
 
 public interface BookRepository extends JpaRepository<Book, Integer>{
 
+	boolean existsByTitleAndAuthor(String title, String author);
+	
 }

@@ -1,4 +1,4 @@
-package com.ninja.library.exception;
+package com.ninja.library.util.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
